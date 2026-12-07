@@ -1,0 +1,70 @@
+
+Printing circles using an enhanced for loop: 
+Circle [radius=100 name=c1]
+Circle [radius=2 name=c2]
+Circle [radius=30 name=c3]
+Circle [radius=408 name=c4]
+Circle [radius=5 name=c5]
+Circle [radius=5 name=c3]
+Circle [radius=8 name=c4]
+
+Printing circles using an iterator: 
+Circle [radius=100 name=c1]
+Circle [radius=2 name=c2]
+Circle [radius=30 name=c3]
+Circle [radius=408 name=c4]
+Circle [radius=5 name=c5]
+Circle [radius=5 name=c3]
+Circle [radius=8 name=c4]
+
+Printing circles using a size() and get(): 
+Circle [radius=100 name=c1]
+Circle [radius=2 name=c2]
+Circle [radius=30 name=c3]
+Circle [radius=408 name=c4]
+Circle [radius=5 name=c5]
+Circle [radius=5 name=c3]
+Circle [radius=8 name=c4]
+
+Printing sorted circles:
+Circle [radius=2 name=c2]
+Circle [radius=5 name=c5]
+Circle [radius=5 name=c3]
+Circle [radius=8 name=c4]
+Circle [radius=30 name=c3]
+Circle [radius=100 name=c1]
+Circle [radius=408 name=c4]
+
+Printing rectangles using an enhanced for loop: 
+Rectangle [width=10, height=12, name=r1]
+Rectangle [width=3, height=3, name=r3]
+Rectangle [width=4, height=32, name=r4]
+Rectangle [width=5, height=1, name=r5]
+Rectangle [width=10, height=12, name=r0]
+Rectangle [width=2, height=20, name=r2]
+
+Printing rectangles using an iterator: 
+Rectangle [width=10, height=12, name=r1]
+Rectangle [width=3, height=3, name=r3]
+Rectangle [width=4, height=32, name=r4]
+Rectangle [width=5, height=1, name=r5]
+Rectangle [width=10, height=12, name=r0]
+Rectangle [width=2, height=20, name=r2]
+
+Printing rectangles using size() and get(): 
+Rectangle [width=10, height=12, name=r1]
+Rectangle [width=3, height=3, name=r3]
+Rectangle [width=4, height=32, name=r4]
+Rectangle [width=5, height=1, name=r5]
+Rectangle [width=10, height=12, name=r0]
+Rectangle [width=2, height=20, name=r2]
+
+Printing sorted rectangles: 
+Rectangle [width=2, height=20, name=r2]
+Rectangle [width=3, height=3, name=r3]
+Rectangle [width=4, height=32, name=r4]
+Rectangle [width=5, height=1, name=r5]
+Rectangle [width=10, height=12, name=r1]
+Rectangle [width=10, height=12, name=r0]
+Circle was not found
+Rectangle was not found
